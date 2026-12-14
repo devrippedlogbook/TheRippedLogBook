@@ -1,6 +1,6 @@
 # Privacy Policy — Ripped Log Book
 
-**Last Updated:** June 2025
+**Last Updated:** Dec 2026
 
 ## Overview
 
@@ -60,12 +60,9 @@ This app is not directed at children under 13. We do not knowingly collect data 
 If you have questions about this privacy policy, please contact:
 
 - **Developer:** dev@therippedlogbook.com 
-- **GitHub:** [Your GitHub Repository URL]
 
 ## Changes to This Policy
 
 Any changes to this privacy policy will be reflected in the app's repository and the hosted version of this document. The "Last Updated" date at the top will be revised accordingly.
 
 ---
-
-> **Hosting Note:** This privacy policy should be hosted at a publicly accessible URL for the Google Play Store listing. A recommended approach is to use **GitHub Pages** — enable GitHub Pages on the repository (or a dedicated docs branch) and link to the hosted `PRIVACY_POLICY.md` from the Play Store listing. This provides a free, reliable, and version-controlled hosting solution.

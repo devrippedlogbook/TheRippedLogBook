@@ -1,6 +1,6 @@
 # Privacy Policy — Ripped Log Book
 
-**Last Updated:** Dec 2026
+**Last Updated:** December 2026
 
 ## Overview
 
@@ -13,7 +13,7 @@ The app allows you to record the following types of data:
 - **Workouts** — exercises, sets, reps, and weights
 - **Nutrition** — calorie and macronutrient intake
 - **Body Fat** — body composition measurements
-- **Cardio** — cardio session details (duration, type, intensity)
+- **Cardio** — cardio session details (duration and intensity)
 - **Step Counts** — daily step count entries
 - **PED Cycles** — performance enhancing drug cycle information
 
@@ -34,7 +34,7 @@ Ripped Log Book does **not**:
 - Use cloud synchronization
 - Integrate with any third-party services, SDKs, or advertising networks
 
-The INTERNET permission is included solely for Flutter framework requirements and potential future features, but no network calls are made by the app.
+The app does not request the INTERNET permission, so it cannot send data over the network.
 
 ## Data Export and Import
 
@@ -53,16 +53,18 @@ All app data is stored locally on your device. To delete all data:
 
 ## Children's Privacy
 
-This app is not directed at children under 13. We do not knowingly collect data from children.
+This app is intended for adults aged 18 and over and is not directed at children. We do not knowingly collect data from children.
+
+## Not Medical Advice
+
+Ripped Log Book is a personal logging tool. It does not provide medical advice, diagnosis, treatment, or dosing guidance. Consult a qualified professional about your health and training.
 
 ## Contact Information
 
 If you have questions about this privacy policy, please contact:
 
-- **Developer:** dev@therippedlogbook.com 
+- **Developer:** dev@therippedlogbook.com
 
 ## Changes to This Policy
 
 Any changes to this privacy policy will be reflected in the app's repository and the hosted version of this document. The "Last Updated" date at the top will be revised accordingly.
-
----
